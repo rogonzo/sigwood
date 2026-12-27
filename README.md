@@ -11,6 +11,14 @@
 
 <br><br clear="all">
 
+## Sigwood
+
+> **Fork note:** This fork adds a `sequential` port scan detector
+> (`sigwood/detectors/sequential.py`) that flags scans visiting ports in
+> near-sequential order. Tested against a real netrecon scan — see
+> [purple-writeups #005](https://github.com/rogonzo/purple-writeups/tree/main/writeups/005-slow-scan-vs-sigwood)
+> for the full result.
+
 **`sigwood`** is a local-first, command-line threat-hunting tool for self-hosters. Point it at
 logs you already have - Zeek, Pi-hole/dnsmasq, syslog, or CloudTrail - and it profiles
 what's in them, then runs a handful of detectors over them: beaconing, suspicious DNS, port
